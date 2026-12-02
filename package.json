@@ -13,9 +13,9 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "adm-zip": "^0.6.0",
+    "adm-zip": "^0.6.1",
     "three": "^0.185.1",
-    "vite": "^8.1.5",
+    "vite": "^8.4.0",
     "vite-plugin-singlefile": "^2.3.3"
   }
 }
